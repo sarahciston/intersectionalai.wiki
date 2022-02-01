@@ -1,1 +1,1 @@
-Welcome to the Intersectional AI Toolkit wiki!
+Experimenting with the Intersectional AI Toolkit wiki to come!
