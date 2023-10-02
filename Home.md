@@ -1,6 +1,6 @@
-# What is the Intersectional AI Toolkit? {#what_is_the_intersectional_ai_toolkit}
+# What is the Intersectional AI Toolkit?
 
-#### A ZINE COLLECTION FOR ARTISTS, ACTIVISTS, MAKERS, ENGINEERS, AND YOU {#a_zine_collection_for_artists_activists_makers_engineers_and_you}
+#### A ZINE COLLECTION FOR ARTISTS, ACTIVISTS, MAKERS, ENGINEERS, AND YOU 
 
 The Intersectional AI Toolkit gathers ideas, ethics, and tactics for
 more ethical, equitable tech. It shows how established queer,
@@ -26,11 +26,11 @@ Please join in by exploring the toolkit, commenting with your questions
 or thoughts, or remixing it into your own new text(s). No experience is
 necessary to participate; all backgrounds and perspectives are welcome!
 
-# What's included? {#whats_included}
+# What's included? 
 
-## 📠 Zine collection {#zine_collection}
+## 📠 Zine collection
 
-#### Our zine collection grows with every in-person and online **zine-making workshop** {#our_zine_collection_grows_with_every_in_person_and_online_zine_making_workshop}
+#### Our zine collection grows with every in-person and online **zine-making workshop** 
 
 -   [😍 Help Me Code IAI](Code_Basics "wikilink")\'s first volume was
     created at the [Creative Code
@@ -44,7 +44,7 @@ necessary to participate; all backgrounds and perspectives are welcome!
 -   \...and new zines coming soon from re:publica, ZK/U, and AI
     Anarchies events in Berlin
 
-### Plus these online issues are continual works-in-progress: READABLE, REMIXABLE, SHAREABLE. {#plus_these_online_issues_are_continual_works_in_progress_readable_remixable_shareable.}
+### Plus these online issues are continual works-in-progress: READABLE, REMIXABLE, SHAREABLE. 
 
 1.  🍦🍦 [A-to-Z IAI](Glossary "wikilink") A double-sided glossary from
     AI technical perspectives and social perspectives
@@ -60,7 +60,7 @@ necessary to participate; all backgrounds and perspectives are welcome!
     Intersectionality](Intersectionality "wikilink") Why listen to
     academic, activist, or artistic approaches?
 
-#### 😁 How do I make my own zine? {#how_do_i_make_my_own_zine}
+#### 😁 How do I make my own zine?
 
 ![fold at solid lines, cut at center scored lines
 only\|300px\|left](zineHowTo.png "fold at solid lines, cut at center scored lines only|300px|left")![refold
@@ -81,7 +81,7 @@ center\|300px\|left](zineHowTo2.png "refold and pinch toward center|300px|left")
         pages apart from each other until they join their neighbors.
     6.  fold the book closed with the covers on the front and back.
 
-### ... and it's pronounced zeen, right? {#and_its_pronounced_zeen_right}
+### ... and it's pronounced zeen, right?
 
 Yep, like "magazine." Like, "I'm so excited to read this zeeeeeeen!"
 
@@ -116,18 +116,18 @@ Society's Rigoberto Lara Guzmán and Sareeta Amrute. Check out the [Who
 Loves IAI](Who_Loves_IAI "wikilink") zine for other zines we love, like
 the \[Techno-Galactic Guide to Software Observation\].
 
-## 🤓 Who's making this IAI TK? {#whos_making_this_iai_tk}
+## 🤓 Who's making this IAI TK?
 
 Developed by Sarah Ciston while a virtual fellow at the HIIG, with
 valued inspiration and collaboration from many others included on the
-**[Community](Community "wikilink")** page. See
-**[Notes](Notes "wikilink")** for more on Sarah's making of this
+**[[Community]]** page. See
+**[[Notes]]** for more on Sarah's making of this
 collection-in-progress and read more below about how you can help it
 grow.
 
-# 😎 ...and how can I contribute? {#and_how_can_i_contribute}
+# 😎 ...and how can I contribute?
 
-### Comment, edit, & remix this {#comment_edit_remix_this}
+### Comment, edit, & remix this 
 
 There are many ways to contribute. One of the most immediate is to join
 in the co-creation of these texts! Feel free to read along, and add your
@@ -148,7 +148,7 @@ one. Don\'t worry, you can\'t break anything!
 We\'ll add more instructions for working with wiki soon, including how
 you can copy this entire wiki as a model to make your own wiki-zine too.
 
-#### Adding your thoughts, edits, and new pages in Wiki Markup style {#adding_your_thoughts_edits_and_new_pages_in_wiki_markup_style}
+#### Adding your thoughts, edits, and new pages in style 
 
 How do I format my contribution?
 
@@ -158,11 +158,11 @@ Cheatsheet\|500px](WikiMarkupCheatsheet.pdf "One-Page Wiki Markup Cheatsheet|500
 [Full Starter Guide to
 Wikipedia](https://upload.wikimedia.org/wikipedia/commons/e/e5/Editing_Wikipedia_brochure_%28Wiki_Education_Foundation%29_%282016%29.pdf)[^2]
 
-# 🤖 See also {#see_also}
+# 🤖 See also 
 
-## Creative Code Collective Resource Hub {#creative_code_collective_resource_hub}
+## Creative Code Collective Resource Hub 
 
-#### THE CODE RESOURCE HUB IS AN EVER-GROWING COMMUNITY-SOURCED DATABASE OF USEFUL TUTORIALS, CODE LIBRARIES, AND INSPIRING PROJECTS --- CURATED FOR CRITICAL AND CREATIVE LEARNING {#the_code_resource_hub_is_an_ever_growing_community_sourced_database_of_useful_tutorials_code_libraries_and_inspiring_projects_curated_for_critical_and_creative_learning}
+#### THE CODE RESOURCE HUB IS AN EVER-GROWING COMMUNITY-SOURCED DATABASE OF USEFUL TUTORIALS, CODE LIBRARIES, AND INSPIRING PROJECTS --- CURATED FOR CRITICAL AND CREATIVE LEARNING 
 
 The IAI Toolkit is closely partnered with the [Creative Code Collective
 Resource Hub](https://creativecodecollective.com/resource-hub.html),
@@ -185,9 +185,6 @@ What values and strategies does it take to support those creating
 intersectional approaches to tech? Plus, lessons learned and strategies
 gained from growing Creative Code Collective.
 
-```{=mediawiki}
-{{DEFAULTSORT:Intersectional AI Toolkit}}
-```
 
 [^1]: [Wiki Education
     Foundation](https://dashboard.wikiedu.org/training)
